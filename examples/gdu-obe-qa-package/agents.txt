@@ -1,0 +1,25 @@
+# Core orchestration and specification
+agents-orchestrator
+multi-agent-systems-architect
+workflow-architect
+product-manager
+project-shepherd
+
+# OBE, analytics, RAG and document output
+statistician
+prompt-engineer
+rag-pipeline-engineer
+data-engineer
+data-visualization-engineer
+database-reliability-engineer
+document-generator
+technical-writer
+
+# Governance and quality
+data-privacy-officer
+compliance-auditor
+code-reviewer
+test-automation-engineer
+evidence-collector
+reality-checker
+
